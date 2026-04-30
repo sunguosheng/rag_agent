@@ -1,0 +1,3 @@
+OpenAI 是一家人工智能公司，致力于开发通用人工智能。
+RAG（Retrieval-Augmented Generation）是一种结合检索与生成的技术。
+Agent 是能够自主决策并调用工具的 AI 系统。
